@@ -9,6 +9,7 @@ Every day, the daily challenge is solved in **Java** using a local **Gemma 4** m
 
 | Date | # | Problem | Difficulty | Solution | Explanation | Verdict | Runtime |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| `2026-12-01` | `1201` | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | `Medium` | [Java](solutions/2026-12-01_ugly-number-iii/Solution.java) | [Explanation](solutions/2026-12-01_ugly-number-iii/README.md) | **ready_for_submission** | `N/A` |
 | `2026-11-30` | `1357` | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | `Medium` | [Java](solutions/2026-11-30_apply-discount-every-n-orders/Solution.java) | [Explanation](solutions/2026-11-30_apply-discount-every-n-orders/README.md) | **ready_for_submission** | `N/A` |
 | `2026-11-29` | `2076` | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | `Hard` | [Java](solutions/2026-11-29_process-restricted-friend-requests/Solution.java) | [Explanation](solutions/2026-11-29_process-restricted-friend-requests/README.md) | **ready_for_submission** | `N/A` |
 | `2026-11-28` | `3947` | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | `Medium` | [Java](solutions/2026-11-28_maximum-number-of-items-from-sale-ii/Solution.java) | [Explanation](solutions/2026-11-28_maximum-number-of-items-from-sale-ii/README.md) | **ready_for_submission** | `N/A` |
