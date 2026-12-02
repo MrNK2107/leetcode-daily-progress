@@ -9,6 +9,7 @@ Every day, the daily challenge is solved in **Java** using a local **Gemma 4** m
 
 | Date | # | Problem | Difficulty | Solution | Explanation | Verdict | Runtime |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| `2026-12-02` | `1202` | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | `Medium` | [Java](solutions/2026-12-02_smallest-string-with-swaps/Solution.java) | [Explanation](solutions/2026-12-02_smallest-string-with-swaps/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-01` | `1201` | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | `Medium` | [Java](solutions/2026-12-01_ugly-number-iii/Solution.java) | [Explanation](solutions/2026-12-01_ugly-number-iii/README.md) | **ready_for_submission** | `N/A` |
 | `2026-11-30` | `1357` | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | `Medium` | [Java](solutions/2026-11-30_apply-discount-every-n-orders/Solution.java) | [Explanation](solutions/2026-11-30_apply-discount-every-n-orders/README.md) | **ready_for_submission** | `N/A` |
 | `2026-11-29` | `2076` | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | `Hard` | [Java](solutions/2026-11-29_process-restricted-friend-requests/Solution.java) | [Explanation](solutions/2026-11-29_process-restricted-friend-requests/README.md) | **ready_for_submission** | `N/A` |
