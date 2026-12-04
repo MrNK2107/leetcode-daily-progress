@@ -9,6 +9,7 @@ Every day, the daily challenge is solved in **Java** using a local **Gemma 4** m
 
 | Date | # | Problem | Difficulty | Solution | Explanation | Verdict | Runtime |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| `2026-12-04` | `3884` | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | `Easy` | [Java](solutions/2026-12-04_first-matching-character-from-both-ends/Solution.java) | [Explanation](solutions/2026-12-04_first-matching-character-from-both-ends/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-03` | `1203` | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | `Hard` | [Java](solutions/2026-12-03_sort-items-by-groups-respecting-dependencies/Solution.java) | [Explanation](solutions/2026-12-03_sort-items-by-groups-respecting-dependencies/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-02` | `1202` | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | `Medium` | [Java](solutions/2026-12-02_smallest-string-with-swaps/Solution.java) | [Explanation](solutions/2026-12-02_smallest-string-with-swaps/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-01` | `1201` | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | `Medium` | [Java](solutions/2026-12-01_ugly-number-iii/Solution.java) | [Explanation](solutions/2026-12-01_ugly-number-iii/README.md) | **ready_for_submission** | `N/A` |
