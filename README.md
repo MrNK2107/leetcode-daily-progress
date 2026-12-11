@@ -9,6 +9,7 @@ Every day, the daily challenge is solved in **Java** using a local **Gemma 4** m
 
 | Date | # | Problem | Difficulty | Solution | Explanation | Verdict | Runtime |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| `2026-12-11` | `3983` | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | `Medium` | [Java](solutions/2026-12-11_subsequence-after-one-replacement/Solution.java) | [Explanation](solutions/2026-12-11_subsequence-after-one-replacement/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-10` | `2295` | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | `Medium` | [Java](solutions/2026-12-10_replace-elements-in-an-array/Solution.java) | [Explanation](solutions/2026-12-10_replace-elements-in-an-array/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-09` | `2301` | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | `Hard` | [Java](solutions/2026-12-09_match-substring-after-replacement/Solution.java) | [Explanation](solutions/2026-12-09_match-substring-after-replacement/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-08` | `2256` | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | `Medium` | [Java](solutions/2026-12-08_minimum-average-difference/Solution.java) | [Explanation](solutions/2026-12-08_minimum-average-difference/README.md) | **ready_for_submission** | `N/A` |
