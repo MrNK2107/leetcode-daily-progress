@@ -9,6 +9,7 @@ Every day, the daily challenge is solved in **Java** using a local **Gemma 4** m
 
 | Date | # | Problem | Difficulty | Solution | Explanation | Verdict | Runtime |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| `2026-12-24` | `319` | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | `Medium` | [Java](solutions/2026-12-24_bulb-switcher/Solution.java) | [Explanation](solutions/2026-12-24_bulb-switcher/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-23` | `2262` | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | `Hard` | [Java](solutions/2026-12-23_total-appeal-of-a-string/Solution.java) | [Explanation](solutions/2026-12-23_total-appeal-of-a-string/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-15` | `1992` | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | `Medium` | [Java](solutions/2026-12-15_find-all-groups-of-farmland/Solution.java) | [Explanation](solutions/2026-12-15_find-all-groups-of-farmland/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-11` | `3983` | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | `Medium` | [Java](solutions/2026-12-11_subsequence-after-one-replacement/Solution.java) | [Explanation](solutions/2026-12-11_subsequence-after-one-replacement/README.md) | **ready_for_submission** | `N/A` |
