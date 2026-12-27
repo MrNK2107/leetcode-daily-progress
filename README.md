@@ -9,6 +9,7 @@ Every day, the daily challenge is solved in **Java** using a local **Gemma 4** m
 
 | Date | # | Problem | Difficulty | Solution | Explanation | Verdict | Runtime |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| `2026-12-27` | `3894` | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | `Easy` | [Java](solutions/2026-12-27_traffic-signal-color/Solution.java) | [Explanation](solutions/2026-12-27_traffic-signal-color/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-26` | `3842` | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | `Easy` | [Java](solutions/2026-12-26_toggle-light-bulbs/Solution.java) | [Explanation](solutions/2026-12-26_toggle-light-bulbs/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-25` | `672` | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | `Medium` | [Java](solutions/2026-12-25_bulb-switcher-ii/Solution.java) | [Explanation](solutions/2026-12-25_bulb-switcher-ii/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-24` | `319` | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | `Medium` | [Java](solutions/2026-12-24_bulb-switcher/Solution.java) | [Explanation](solutions/2026-12-24_bulb-switcher/README.md) | **ready_for_submission** | `N/A` |
