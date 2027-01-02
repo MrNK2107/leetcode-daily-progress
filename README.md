@@ -9,6 +9,7 @@ Every day, the daily challenge is solved in **Java** using a local **Gemma 4** m
 
 | Date | # | Problem | Difficulty | Solution | Explanation | Verdict | Runtime |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
+| `2027-01-02` | `1796` | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | `Easy` | [Java](solutions/2027-01-02_second-largest-digit-in-a-string/Solution.java) | [Explanation](solutions/2027-01-02_second-largest-digit-in-a-string/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-30` | `2053` | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | `Easy` | [Java](solutions/2026-12-30_kth-distinct-string-in-an-array/Solution.java) | [Explanation](solutions/2026-12-30_kth-distinct-string-in-an-array/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-29` | `3530` | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | `Hard` | [Java](solutions/2026-12-29_maximum-profit-from-valid-topological-order-in-dag/Solution.java) | [Explanation](solutions/2026-12-29_maximum-profit-from-valid-topological-order-in-dag/README.md) | **ready_for_submission** | `N/A` |
 | `2026-12-27` | `3894` | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | `Easy` | [Java](solutions/2026-12-27_traffic-signal-color/Solution.java) | [Explanation](solutions/2026-12-27_traffic-signal-color/README.md) | **ready_for_submission** | `N/A` |
